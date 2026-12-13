@@ -1,0 +1,27 @@
+{
+  "name": "アンピカクニン｜災害時の安否確認の一覧",
+  "short_name": "アンピカクニン",
+  "description": "開始：災害名・発生日時で「確認」を作る（前の確認は残る）。名簿：学級・番号・氏名・保護者の電話・きょうだい（同じ家庭はまとめて確認）。確認：子どもごとに 無事／けが／連絡つかず／未確認、けがの内容、いる場所（自宅・避難所名・親戚の家・その他",
+  "id": "/anpi-kakunin/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#dc2626",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
